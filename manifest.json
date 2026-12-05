@@ -1,0 +1,6 @@
+{
+  "name": "Call Lite",
+  "description": "Bloqueia imagens pra gastar menos memoria",
+  "authors": [{ "name": "pokas" }],
+  "main": "index.js"
+}
